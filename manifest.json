@@ -1,0 +1,15 @@
+{
+  "name": "SIAHS Assessment Portal",
+  "short_name": "SIAHS Portal",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eef7f1",
+  "theme_color": "#1b6b38",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
